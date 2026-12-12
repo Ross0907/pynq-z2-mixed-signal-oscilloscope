@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/assets/hardware/revA_20260914_lit_iso.png" width="960" alt="PYNQ-Z2 mixed-signal oscilloscope PCB render">
+  <img src="docs/assets/hardware/render_pynq_z2_wired_top.webp" width="960" alt="PYNQ-Z2 mixed-signal oscilloscope mounted on a PYNQ-Z2, wired up (ray-traced KiCad render)">
 </p>
 
 A custom **dual-channel 16-bit mixed-signal oscilloscope, logic-analyzer interface, and arbitrary-waveform/function-generator platform** built around the **PYNQ-Z2**, **AD9655**, **AD9102**, **ADA4927-2**, and **ADA4817-2**.
@@ -60,25 +60,25 @@ PYNQ-Z2 control
 ## PCB
 
 <p align="center">
-  <img src="docs/assets/hardware/revA_upload_pcbiso_f6d9cb6d20.png" width="47.143%" alt="PCB isometric view">
-  <img src="docs/assets/hardware/revA_upload_pcbpynqiso_63e5e92bf8.png" width="51.857%" alt="PYNQ-Z2 with oscilloscope board">
+  <img src="docs/assets/hardware/render_pcb_iso_top.webp" width="51.276%" alt="Oscilloscope PCB, isometric top view">
+  <img src="docs/assets/hardware/render_pcb_iso_bottom.webp" width="47.724%" alt="Oscilloscope PCB, isometric bottom view">
 </p>
 
 <p align="center">
-  <img src="docs/assets/hardware/revA_upload_pcbbottomrender_97dc18fa79.png" width="49.603%" alt="PCB rendered back view">
-  <img src="docs/assets/hardware/revA_upload_pcbtoprender_5d588d03a3.png" width="49.397%" alt="PCB rendered top view">
+  <img src="docs/assets/hardware/render_pcb_top.webp" width="49.5%" alt="Oscilloscope PCB, top view">
+  <img src="docs/assets/hardware/render_pcb_bottom.webp" width="49.5%" alt="Oscilloscope PCB, bottom view">
 </p>
 
 <p align="center">
-  <img src="docs/assets/hardware/revA_upload_pcbback_9ee6acc6ed.png" width="50.781%" alt="PCB cropped back view">
-  <img src="docs/assets/hardware/revA_upload_pcbtop_f079d667f2.png" width="48.219%" alt="PCB cropped top view">
+  <img src="docs/assets/hardware/render_pynq_z2_wired_bottom.webp" width="53.073%" alt="Mounted on the PYNQ-Z2, underside">
+  <img src="docs/assets/hardware/render_tang25k_wired_top.webp" width="45.927%" alt="Alternative platform: on a Sipeed Tang Primer 25K dock with the termination hat, HDMI over FFC and the D1B ribbon">
 </p>
+
+<p align="center"><sub>Ray-traced in KiCad. Bottom row: mounted on the PYNQ-Z2 (left) and on a Tang Primer 25K with the termination hat (right).</sub></p>
 
 The board integrates two analog-input BNCs, a dedicated waveform-generator BNC, FPGA interconnects, logic-analyzer connectivity, clocking, power conversion, local regulation, and distributed test points. Critical high-speed routes use continuous reference planes, dense ground stitching, and short FDA-to-ADC interconnects.
 
 [Full schematic PDF](docs/schematics/Pynq_Oscilloscope_schematic.pdf) · [PCB layer PDF](docs/pcb/Pynq_Oscilloscope_pcb_layers.pdf)
-
-Native EasyEDA Pro design files will be published once the migrated PCB passes geometry, routing, solder-mask, net-connectivity, and DRC checks.
 
 ## Analog front end
 
@@ -195,12 +195,12 @@ PowerDC analysis includes the completed AWG load model, TPS61033 boost stage, LM
 | ADC digital passive SI | **PASS** |
 | AWG post-layout simulation | **PASS** |
 | PowerDC with AWG loads | **PASS** |
-| PCB DRC / ERC (Rev. A reference) | **0 violations / 0 warnings**; EasyEDA conversion validation pending |
+| PCB DRC / ERC (Rev. A) | **0 violations / 0 warnings** |
 | Hardware characterization | **Pending fabrication** |
 
 ## Engineering toolchain
 
-- **EasyEDA Pro** — schematic and PCB design migration; Rev. A conversion undergoing geometry, layer, net-connectivity, and DRC verification
+- **KiCad** — schematic capture, PCB layout, DRC/ERC and 3D renders
 - **Cadence PSpice** — analog AC, transient, bias, and loaded converter-interface simulation
 - **Cadence Sigrity PowerSI** — post-layout passive extraction and signal-integrity analysis
 - **Cadence Sigrity PowerDC** — board-level power-distribution analysis
