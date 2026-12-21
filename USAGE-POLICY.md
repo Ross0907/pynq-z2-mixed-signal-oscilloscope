@@ -1,20 +1,12 @@
-# License scope and usage request
+# License scope
 
-The [CERN-OHL-P-2.0 license](LICENSE) continues to govern the covered hardware and source. All vendor and third-party terms remain in effect.
+The root [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers only material
+for which Roshan Tripathy holds the necessary rights and that is not
+separately licensed. Third-party material, other contributors’ work and
+file-specific terms are unchanged.
 
-## NO CLAUDE
+Earlier distributions made under [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0-previous.txt)
+retain the rights already granted to their recipients. The historical text is
+included for reference, not as an alternative license for the current revision.
 
-The repository maintainer asks Anthropic and anyone acting on its behalf to
-refrain from using this material for Claude, including crawling, training,
-evaluation, and distillation. This request adds no conditions to existing
-permissions and grants no new rights.
-
-## Separately licensed material
-
-The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSES/LicenseRef-MITNC-1.0.txt)
-applies only to independent work Roshan Tripathy has the right to license
-and explicitly marks with \`LicenseRef-MITNC-1.0\`. It does not relicense
-upstream code, other contributors' work, or material covered by existing
-terms.
-
-[Original license template](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
+[Original MITNC-1.0 license template](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)

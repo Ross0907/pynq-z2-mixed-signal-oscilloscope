@@ -223,10 +223,8 @@ PowerDC analysis includes the completed AWG load model, TPS61033 boost stage, LM
 
 ## License
 
-Original project material in this repository is released under the **CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)**. The licence covers the project source made available here, including hardware design source and related digital design material, unless a file states otherwise.
+Original project material that Roshan Tripathy has the right to license is now offered under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), unless otherwise marked.
 
-This project was fully designed and simulated by Roshan Tripathy
+This project was fully designed and simulated by Roshan Tripathy.
 
-See [LICENSE](LICENSE) for the complete licence text.
-
-Third-party vendor models, component libraries, trademarks, datasheets, and externally sourced material retain their respective owners' terms and are not relicensed by this repository.
+Previously granted rights under [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0-previous.txt) are unaffected. File-specific licenses and notices, other contributors’ material, and third-party terms remain unchanged. See [license scope](USAGE-POLICY.md).
